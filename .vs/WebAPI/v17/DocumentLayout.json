@@ -1,0 +1,116 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\controllers\\todoitemswithsql controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:controllers\\todoitemswithsql controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:dal\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\data\\todo.db||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:data\\todo.db||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\model\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:model\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|c:\\users\\pc\\downloads\\webapi\\webapi\\webapi\\webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F0BC51A-E148-435A-B27B-870D35BA9067}|WebAPI.csproj|solutionrelative:webapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoItemsWithSQL Controller.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Controllers\\TodoItemsWithSQL Controller.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoItemsWithSQL Controller.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Controllers\\TodoItemsWithSQL Controller.cs",
+              "RelativeToolTip": "Controllers\\TodoItemsWithSQL Controller.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:56:41.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\DAL\\Database.cs",
+              "RelativeDocumentMoniker": "DAL\\Database.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\DAL\\Database.cs",
+              "RelativeToolTip": "DAL\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T06:41:38.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "todo.db",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Data\\todo.db",
+              "RelativeDocumentMoniker": "Data\\todo.db",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Data\\todo.db",
+              "RelativeToolTip": "Data\\todo.db",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGHSURBVDhPjZPNSxtBGIefXTcSYlv2T1CKWAVFSgsVvClCexBEqteK5yJEl22gheLBD4KCIPpneGwp4hcKNdQqiGDxkNBW8WI\u002BDtltkp2Ml\u002B6iO8b4wMB8/N6HeWFG4z8J20qDbPbXKlrGqzKUTCaPgi0pZTBP2FOyXC7XHAl7Sk5//pSzLKs7KAL0m4t6vBsbNx83RTdvSh4sME2T1ZVlXNc1DV1uhs\u002BVFtZ3f8hvOymlFb8dv065wclZhq/b\u002B2Rzea6yOda\u002BbPHz\u002BDQcC1AEhq7jOC4vutp52d2B4zoYhhILUE48IahUyoiqoCoEXqWC54lwLEARlEolNGBrL8XG7nc0DVIHhzjuv3AU7hI873zGyOAATx7FEJ7g4vKc33//MLe4xOmvs3BcFfgMvenndV8vhXyBmY82\u002BWyWaLQxHKstACgWHQwd3sctIpGGWy/X515BW\u002BtTPsQn6O15xcLcDC3N6le5VwDQFIsx\u002BnY4vB1QV1APzZ8k7Mk0aOod70RmZucXWgCuAZnTw6qHi\u002BiqAAAAAElFTkSuQmCC",
+              "WhenOpened": "2025-12-02T06:28:25.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Controllers\\TodoItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoItemsController.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Controllers\\TodoItemsController.cs",
+              "RelativeToolTip": "Controllers\\TodoItemsController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowE0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:34:16.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Model\\TodoItem.cs",
+              "RelativeDocumentMoniker": "Model\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\Model\\TodoItem.cs",
+              "RelativeToolTip": "Model\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T06:20:43.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WebAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\WebAPI.csproj",
+              "RelativeDocumentMoniker": "WebAPI.csproj",
+              "ToolTip": "C:\\Users\\PC\\Downloads\\WebAPI\\WebAPI\\WebAPI\\WebAPI.csproj",
+              "RelativeToolTip": "WebAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-25T06:16:33.813Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
